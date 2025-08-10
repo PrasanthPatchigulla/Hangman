@@ -1,0 +1,8 @@
+pizza
+cars
+school
+college
+home
+vegetables
+fruits
+non vegetables
